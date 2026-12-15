@@ -1,6 +1,6 @@
 # A Garagem de Vice City
 
-Laboratório Prático 03 de **Programação Orientada a Objetos** 
+Laboratório Prático 03 de Programação Orientada a Objetos
 
 Em Leonida, Lucia e Jason precisam organizar a garagem: quais veículos possuem, quanto gastaram, de que categorias são e quantos quilômetros rodaram em cada um. O projeto modela essa garagem em Java usando o framework de coleções (`List`, `Set` e `Map`).
 
